@@ -1,0 +1,8 @@
+*.o
+*.out
+*.exe
+*.mp3
+mp3
+mp3_reader
+mp3_tag_reader
+.vscode/
